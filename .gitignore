@@ -1,17 +1,47 @@
-### IntelliJ IDEA ###
+### Java compiled files and runtime output ###
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+*.hprof
+*.jfr
+
+### IntelliJ IDEA / Kotlin ###
+.idea/
+*.iml
+*.ipr
+*.iws
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
-.kotlin
+.kotlin/
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+### Gradle ###
+.gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+# Keep Gradle wrapper files versioned for reproducible builds.
+!gradle/wrapper/gradle-wrapper.jar
 
 ### Eclipse ###
-.apt_generated
+.apt_generated/
+.apt_generated_tests/
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
-.sts4-cache
+.sts4-cache/
 bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
@@ -26,5 +56,28 @@ bin/
 ### VS Code ###
 .vscode/
 
-### Mac OS ###
+### Local environment configuration ###
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+### Temporary files and editor backups ###
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+### macOS ###
 .DS_Store
+.AppleDouble
+._*
+.LSOverride
+
+### Windows ###
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
