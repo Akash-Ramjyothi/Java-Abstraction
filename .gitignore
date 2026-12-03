@@ -1,3 +1,5 @@
+# Project sources, build scripts, dependency JARs, and lockfiles belong in Git.
+
 ### Java compiled files and runtime output ###
 *.class
 *.log
@@ -5,6 +7,7 @@ hs_err_pid*
 replay_pid*
 *.hprof
 *.jfr
+*.heapdump
 
 ### IntelliJ IDEA / Kotlin ###
 .idea/
@@ -15,6 +18,7 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin/
+.kotlin-sessions/
 
 ### Maven ###
 target/
@@ -24,14 +28,27 @@ pom.xml.versionsBackup
 pom.xml.next
 release.properties
 dependency-reduced-pom.xml
+.mvn/timing.properties
+.mvn/build-cache/
+# Keep .mvn/wrapper/, mvnw, and mvnw.cmd versioned.
 
 ### Gradle ###
 .gradle/
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
-# Keep Gradle wrapper files versioned for reproducible builds.
-!gradle/wrapper/gradle-wrapper.jar
+# Keep gradle/wrapper/, gradlew, and gradlew.bat versioned.
+
+### Test reports and code coverage ###
+/coverage/
+/test-output/
+/surefire-reports/
+/failsafe-reports/
+/jacoco.exec
+/jacoco-it.exec
+/jacoco.xml
+/jacoco.csv
+.jacocodata
 
 ### Eclipse ###
 .apt_generated/
@@ -42,6 +59,8 @@ build/
 .settings/
 .springBeans
 .sts4-cache/
+.metadata/
+.recommenders/
 bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
@@ -55,6 +74,13 @@ bin/
 
 ### VS Code ###
 .vscode/
+.history/
+*.code-workspace
+
+### Java language servers ###
+.jdtls/
+.java-build/
+.classpath.local
 
 ### Local environment configuration ###
 .env
@@ -68,6 +94,9 @@ bin/
 *.temp
 *.swp
 *.swo
+*.bak
+*.orig
+*.rej
 *~
 
 ### macOS ###
@@ -75,9 +104,15 @@ bin/
 .AppleDouble
 ._*
 .LSOverride
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
 
 ### Windows ###
 Thumbs.db
 ehthumbs.db
+ehthumbs_vista.db
 Desktop.ini
 $RECYCLE.BIN/
+*.stackdump
